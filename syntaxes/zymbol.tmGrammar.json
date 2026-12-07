@@ -121,7 +121,11 @@
           "patterns": [
             {
               "name": "constant.character.escape.zymbol",
-              "match": "\\\\(n|t|\"|'|\\\\|\\{|\\}|u\\{[0-9A-Fa-f]+\\})"
+              "match": "\\\\[ntr0\\\\'\"{}]"
+            },
+            {
+              "name": "invalid.illegal.escape.zymbol",
+              "match": "\\\\."
             },
             {
               "name": "constant.other.placeholder.zymbol",
@@ -135,7 +139,7 @@
       "patterns": [
         {
           "name": "string.quoted.single.zymbol",
-          "match": "'([^'\\\\]|\\\\(n|t|\"|'|\\\\|u\\{[0-9A-Fa-f]+\\}))'"
+          "match": "'([^'\\\\]|\\\\[ntr0\\\\'\"{}])'"
         }
       ]
     },
