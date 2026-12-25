@@ -393,7 +393,7 @@
         {
           "comment": "Compound assignment operators — must precede plain = and single chars",
           "name": "keyword.operator.assignment.compound.zymbol",
-          "match": "\\+=|-=|\\*=|/=|%=|\\^="
+          "match": "\\+=|-=|\\*=|/!=|/=|%=|\\^="
         },
         {
           "comment": "Increment / decrement — must precede + and -",
@@ -604,7 +604,7 @@
         {
           "comment": "Arithmetic — ^ is exponentiation (Zymbol), ** is NOT used",
           "name": "keyword.operator.arithmetic.zymbol",
-          "match": "\\^|\\+|\\-|\\*|\\/|%"
+          "match": "\\^|\\+|\\-|\\*|\\/!?|%"
         },
         {
           "name": "keyword.operator.member-access.zymbol",

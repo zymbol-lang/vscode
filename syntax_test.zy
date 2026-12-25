@@ -118,6 +118,7 @@ n += 5    // 15
 n -= 2    // 13
 n *= 2    // 26
 n /= 2    // 13
+n /!= 1   // 13
 n %= 5    // 3
 n ^= 2    // 9
 n++       // 10
@@ -138,6 +139,7 @@ pow_r = 2 ^ 10
 >> 9 - 2 ¶
 >> 3 * 4 ¶
 >> 8 / 2 ¶
+>> 9 /! 2 ¶
 >> 10 % 3 ¶
 
 // Equality  (==  <>)
@@ -877,8 +879,9 @@ i_val = 42
 f_val = 3.14
 >> ##.f_val ¶           // → 3.14
 
-// ##. enables float division
->> ##.7 / 2 ¶           // → 3.5  (float division)
+// / always gives a Float; /! divides two Ints
+>> 7 / 2 ¶              // → 3.5
+>> 7 /! 2 ¶             // → 3
 
 // ### — convert Float to Int via rounding (half-up)
 >> ###3.7 ¶             // → 4
